@@ -1,0 +1,371 @@
+html, body {
+   
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    box-sizing: border-box;
+   font-family: 'Roboto', sans-serif;
+    
+}
+header {
+     background-color:#f7f7f7;
+     position: sticky;
+     top: 0;
+     z-index: 3;
+     
+}
+
+
+header .head {
+
+display: flex;
+justify-content: space-between;
+align-items: center;
+position: relative;
+
+
+}
+
+
+.head .img2 {
+
+width: 30ps;
+height: 30px;
+transform: translateX(-50px);
+
+}
+nav {
+    
+    transform: translateX(400px);
+}
+ 
+
+nav ul{
+
+list-style-type: none;
+padding: 0px;
+margin: 0px;
+overflow: hidden;
+}
+
+nav a{
+
+color: darkblue;
+text-decoration: none;
+font-size: 20px;
+padding: 15px;
+margin-right: 20px;
+display: block;
+text-align:center;
+
+
+}
+
+nav a:hover{
+
+color: rgb(9, 119, 192);
+text-decoration: underline;
+
+}
+
+nav li {
+    float: left;
+}
+
+
+.break2 {
+
+text-align: center;
+height:400px;
+background-image: url(blog-hero.jpg);
+background-position: center;
+background-size: cover;
+
+
+
+
+}
+
+.break2 h1 {
+
+    color: white;
+    font-size:xx-large;
+    
+    transform: translateY(100px);
+
+}
+
+.break2 p {
+
+    color: white;
+    
+    transform: translateY(100px);
+
+}
+
+
+.cards {
+
+display: flex;
+flex-direction: column;
+gap: 120px;
+margin-top: 115px;
+margin-left: 112px;
+
+}
+
+.card1 {
+
+    background-image: url(blog-01.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 325px;
+    height: 335px;
+    
+    
+}
+.card2 {
+
+background-image: url(blog-02.jpg);
+background-position: center;
+background-size: cover;
+ background-repeat: no-repeat;
+ width: 325px;
+ height: 335px;
+}
+.card3 {
+
+background-image: url(blog-03.jpg);
+background-position: center;
+background-size: cover;
+ background-repeat: no-repeat;
+ width: 325px;
+ height: 335px;
+}
+.card4 {
+
+background-image: url(blog-04.jpg);
+background-position: center;
+background-size: cover;
+ background-repeat: no-repeat;
+ width: 325px;
+ height: 335px;
+}
+.card5 {
+
+background-image: url(blog-05.jpg);
+background-position: center;
+background-size: cover;
+ background-repeat: no-repeat;
+ width: 325px;
+ height: 335px;
+}
+.card6 {
+
+background-image: url(blog-06.jpg);
+background-position: center;
+background-size: cover;
+background-repeat: no-repeat;
+width: 325px;
+height: 335px;
+}
+.card7 {
+
+background-image: url(blog-07.jpg);
+background-position: center;
+background-size: cover;
+background-repeat: no-repeat;
+width: 325px;
+height: 335px;
+}
+
+
+
+.description {
+
+    text-align:left;
+    overflow: hidden;
+    transform: translatex(281px);
+    width: 561px;
+
+}
+
+.description h2 {
+
+color: darkblue;
+font-size: 29px;
+
+
+
+}
+
+.description p {
+
+color: #666;
+
+
+}
+
+.description a {
+
+text-decoration:none ;
+color: darkblue;
+font-size: small;
+font: bold;
+font-weight: bold;
+
+
+}
+
+.number {
+
+font-size: 97px;
+transform: translate(-34px , -345px);
+font-weight: bold;
+color: #d6cfcf;
+
+
+}
+
+
+.buttons {
+
+display: flex;
+justify-content: center;
+gap: 5px;
+margin-top: 50px;
+
+
+
+}
+
+
+.buttons button {
+
+background-color: darkblue;
+color: #f7f7f7;
+font-weight: bold;
+width: 50px;
+height: 50px;
+cursor: pointer;
+
+
+
+}
+
+
+
+
+
+
+
+
+.break4 {
+
+background-color: rgb(25, 25, 64);
+display: flex;
+justify-content:center;
+align-items: center;
+gap:393px ;
+width: 100%;
+height: 150px;
+margin-top: 40px;
+
+}
+
+.break4   input {
+
+  height: 30px;
+  width: 267px;
+
+
+}
+.break4   button {
+
+  height: 35px;
+  transform: translateX(-5px);
+  background-color: rgb(47, 47, 229);
+  color: #e5e5e5;
+  
+
+  
+}
+.break4 h3 {
+
+ color: white;
+ font-size:larger;
+  
+}
+.break4   p {
+
+ color: gray;
+  
+}
+.break4   span {
+color: gold;
+  
+}
+
+
+
+.footer {
+    background: #f7f7f7;
+    padding: 50px 60px 10px;
+    font-family: Arial, sans-serif;
+}
+
+.footer .container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.footer-col {
+    width: 23%;
+    min-width: 200px;
+}
+
+.footer-col h3 {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.footer-col p,
+.footer-col a {
+    color: #444;
+    font-size: 14px;
+    margin-bottom: 10px;
+    display: block;
+    text-decoration: none;
+}
+
+.footer-col a:hover {
+    color: #000;
+}
+
+.social-icons i {
+    font-size: 18px;
+    margin-right: 10px;
+    cursor: pointer;
+}
+
+.store-btn {
+    width: 130px;
+    margin: 5px 0;
+    display: block;
+}
+
+.footer-col img {
+    width: 120px;
+    margin-right: 5px;
+}
+
+.footer .copyright {
+    text-align: center;
+    margin-top: 20px;
+    padding-top: 10px;
+    color: #666;
+    border-top: 1px solid #ddd;
+    font-size: 14px;
+}

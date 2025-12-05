@@ -1,0 +1,383 @@
+html, body {
+   
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    box-sizing: border-box;
+   font-family: 'Roboto', sans-serif;
+    
+}
+header {
+     background-color:#f7f7f7;
+     position: sticky;
+     top: 0;
+     z-index: 3;
+     
+}
+
+
+header .head {
+
+display: flex;
+justify-content: space-between;
+align-items: center;
+position: relative;
+
+
+}
+
+
+.head .img2 {
+
+width: 30ps;
+height: 30px;
+transform: translateX(-50px);
+
+}
+nav {
+    
+    transform: translateX(400px);
+}
+ 
+
+nav ul{
+
+list-style-type: none;
+padding: 0px;
+margin: 0px;
+overflow: hidden;
+}
+
+nav a{
+
+color: darkblue;
+text-decoration: none;
+font-size: 20px;
+padding: 15px;
+margin-right: 20px;
+display: block;
+text-align:center;
+
+
+}
+
+nav a:hover{
+
+color: rgb(9, 119, 192);
+text-decoration: underline;
+
+}
+
+nav li {
+    float: left;
+}
+
+
+.break2 {
+
+text-align: center;
+height:300px;
+background-image: url(hero-shop.jpg);
+background-position: center;
+background-size: cover;
+
+
+
+}
+
+.break2 h1 {
+
+    color: white;
+    font-size:xx-large;
+    
+    transform: translateY(100px);
+
+}
+
+.break2 p {
+
+    color: white;
+    
+    transform: translateY(100px);
+
+}
+
+
+
+.card {
+
+display: flex;
+flex-direction: row;
+justify-content: center;
+margin-top: 115px;
+margin-left: 112px;
+background-image: url(about-us.jpg);
+ background-position: center;
+ background-size: cover;
+ background-repeat: no-repeat;
+ width: 596px;
+ height: 384px;
+ position: relative;
+ left: 66px;
+ border-radius: 10px;
+
+
+
+}
+
+.description {
+
+    text-align:left;
+    overflow: hidden;
+    transform: translatex(281px);
+    width: 561px;
+    position: absolute;
+    top: -85px;
+    left: 429px;
+    font-size: 19px;
+
+}
+
+.description h2 {
+
+color: darkblue;
+font-size: 29px;
+
+
+
+}
+
+.description p {
+
+color: #666;
+
+
+}
+
+
+
+
+
+
+.A {
+
+  display: flex;
+  justify-content:center;
+  gap: 50px;
+  margin-top: 50px;
+
+
+}
+
+
+.A .B {
+
+width: 275px;
+height: 210px;
+text-align: center;
+padding-top: 10px;
+border: 1px solid #e5e5e5;
+border-radius: 12px;
+box-shadow: 0 4px 12px rgba(0, 0, 0, 0.07);
+padding: 20px;
+margin-top: 50px;
+background: #fff;
+
+
+
+}
+
+.B img {
+
+width: 93px;
+height: 100px;
+border-radius: 10px;
+
+
+}
+
+
+.card2 {
+
+display: flex;
+justify-content: space-around;
+margin-top: 115px;
+margin-left: 112px;
+background-image: url(our-values.png);
+ background-position: center;
+ background-size: cover;
+ background-repeat: no-repeat;
+ width: 257px;
+ height: 252px;
+ position: relative;
+ left: 889px;
+ border-radius: 10px;
+ 
+
+
+
+}
+
+
+
+
+
+.description2 {
+
+
+position: absolute;
+
+left: -745px;
+
+
+
+}
+.description2 h1{
+
+
+color: darkblue;
+
+
+}
+.description2 span {
+
+
+color: skyblue;
+
+
+}
+.description2 p{
+
+
+color: gray;
+
+
+}
+.description2 #b1{
+
+
+background-image: url(app-store.jpg);
+
+
+}
+.description2 #b2{
+
+
+background-image: url(google-play.jpg);
+
+
+}
+button {
+
+    width: 174px;
+    height: 50px;
+    cursor: pointer;
+}
+
+
+
+.break4 {
+
+background-color: rgb(25, 25, 64);
+display: flex;
+justify-content:center;
+align-items: center;
+gap:393px ;
+width: 100%;
+height: 150px;
+margin-top: 40px;
+
+}
+
+.break4   input {
+
+  height: 30px;
+  width: 267px;
+
+
+}
+.break4   button {
+
+  height: 35px;
+  transform: translateX(-5px);
+  background-color: rgb(47, 47, 229);
+  color: #e5e5e5;
+  
+
+  
+}
+.break4 h3 {
+
+ color: white;
+ font-size:larger;
+  
+}
+.break4   p {
+
+ color: gray;
+  
+}
+.break4   span {
+color: gold;
+  
+}
+.footer {
+    background: #f7f7f7;
+    padding: 50px 60px 10px;
+    font-family: Arial, sans-serif;
+}
+
+.footer .container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.footer-col {
+    width: 23%;
+    min-width: 200px;
+}
+
+.footer-col h3 {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.footer-col p,
+.footer-col a {
+    color: #444;
+    font-size: 14px;
+    margin-bottom: 10px;
+    display: block;
+    text-decoration: none;
+}
+
+.footer-col a:hover {
+    color: #000;
+}
+
+.social-icons i {
+    font-size: 18px;
+    margin-right: 10px;
+    cursor: pointer;
+}
+
+.store-btn {
+    width: 130px;
+    margin: 5px 0;
+    display: block;
+}
+
+.footer-col img {
+    width: 120px;
+    margin-right: 5px;
+}
+
+.footer .copyright {
+    text-align: center;
+    margin-top: 20px;
+    padding-top: 10px;
+    color: #666;
+    border-top: 1px solid #ddd;
+    font-size: 14px;
+}
